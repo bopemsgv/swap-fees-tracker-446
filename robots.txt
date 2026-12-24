@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bopemsgv.github.io/swap-fees-tracker-446/sitemap.xml
